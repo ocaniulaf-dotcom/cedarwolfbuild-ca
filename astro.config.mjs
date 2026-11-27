@@ -5,9 +5,13 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   trailingSlash: "always",
-  site: "https://cedarwolfbuild.ca",
+  site: "https://www.cedarwolfbuild.ca",
   base: "/",
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !/\/(thank-you|work)\/$/.test(page),
+    }),
+  ],
   vite: {
     plugins: [tailwindcss()],
   },

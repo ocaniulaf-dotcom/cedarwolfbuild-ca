@@ -2,29 +2,25 @@
 const business = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
-  "@id": "https://cedarwolfbuild.ca/#business",
+  "@id": "https://www.cedarwolfbuild.ca/#business",
   "name": "CedarWolf Build + Design",
-  "url": "https://cedarwolfbuild.ca/",
-  "logo": "https://cedarwolfbuild.ca/images/CEDARWOLF_BUILD_DESIGN_LOGO.png",
-  "image": "https://cedarwolfbuild.ca/images/CEDARWOLF_BUILD_DESIGN_LOGO.png",
-  "description": "CedarWolf Build + Design provides fence installation, deck building, land clearing, epoxy flooring, small projects, and renovation services in Kelowna and the Okanagan.",
+  "legalName": "CedarWolf Build + Design Inc.",
+  "url": "https://www.cedarwolfbuild.ca/",
+  "logo": "https://www.cedarwolfbuild.ca/images/CEDARWOLF_BUILD_DESIGN_LOGO.png",
+  "image": "https://www.cedarwolfbuild.ca/images/CEDARWOLF_BUILD_DESIGN_LOGO.png",
+  "description": "Kelowna contractor for fence installation and repair, custom gates, deck building and repair, epoxy and polyaspartic floor coatings, land clearing and forestry mulching, and kitchen, bathroom, basement and interior renovations. Serving Kelowna, West Kelowna, Lake Country, Peachland and Vernon. Insured, WorkSafeBC covered, free on-site estimates.",
   "telephone": "+1-778-594-1722",
   "email": "projects@cedarwolfbuild.ca",
   "priceRange": "$$",
   "areaServed": [
-    {
-      "@type": "City",
-      "name": "Kelowna"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "Okanagan"
-    },
-    {
-      "@type": "AdministrativeArea",
-      "name": "British Columbia"
-    }
+    { "@type": "City", "name": "Kelowna" },
+    { "@type": "City", "name": "West Kelowna" },
+    { "@type": "City", "name": "Lake Country" },
+    { "@type": "City", "name": "Peachland" },
+    { "@type": "City", "name": "Vernon" },
+    { "@type": "AdministrativeArea", "name": "Okanagan, British Columbia" }
   ],
+  "knowsLanguage": ["en", "es"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Kelowna",
@@ -77,6 +73,30 @@ const business = {
         "itemOffered": {
           "@type": "Service",
           "name": "Kitchen renovations and small projects",
+          "areaServed": "Kelowna, BC"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Bathroom renovations",
+          "areaServed": "Kelowna, BC"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Basement renovations",
+          "areaServed": "Kelowna, BC"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Interior renovations and flooring",
           "areaServed": "Kelowna, BC"
         }
       }
