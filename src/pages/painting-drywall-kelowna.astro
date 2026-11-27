@@ -1,0 +1,114 @@
+---
+import RenovationLanding from "../components/RenovationLanding.astro";
+
+const services = [
+  {
+    title: "Drywall Repair & Patching",
+    image: "/images/Renovation/drywall-patch-repair-kelowna.jpg",
+    alt: "Drywall patch repair on a ceiling in Kelowna by CedarWolf Build + Design",
+    desc: "Holes, cracks, water damage, old fixture and plumbing openings repaired, taped, mudded and sanded smooth before painting."
+  },
+  {
+    title: "Ceiling Repairs",
+    image: "/images/Renovation/drywall-ceiling-repair-kelowna.jpg",
+    alt: "Ceiling drywall repair in progress in a Kelowna home",
+    desc: "Ceiling patches and repairs after leaks, fan or light changes, and renovation work, blended into the surrounding surface."
+  },
+  {
+    title: "Interior Painting",
+    image: "/images/Renovation/interior-painting-kelowna-hero.jpg",
+    alt: "Freshly painted interior walls in a Kelowna room",
+    desc: "Walls and ceilings painted for single rooms, full homes, condos and rental turnovers, with careful prep and clean lines."
+  },
+  {
+    title: "Bathroom Painting",
+    image: "/images/Renovation/bathroom-walls-painted-kelowna.jpg",
+    alt: "Bathroom walls repainted in a Kelowna home",
+    desc: "Bathrooms prepped, repaired and repainted with paint suited to humid rooms."
+  },
+  {
+    title: "Doors, Trim & Baseboards",
+    image: "/images/Renovation/door-and-trim-painting-kelowna.jpg",
+    alt: "Painted door and trim in a renovated Kelowna interior",
+    desc: "Doors, frames, baseboards and trim painted to finish the room and freshen up older interiors."
+  },
+  {
+    title: "Rental & Commercial Repaints",
+    image: "/images/Renovation/commercial-interior-painting-kelowna.jpg",
+    alt: "Repainted commercial interior space in Kelowna",
+    desc: "Repairs and repaints for rental units, offices and small commercial spaces between tenants."
+  }
+];
+
+const projects = [
+  {
+    image: "/images/Renovation/bathroom-painting-prep-kelowna.jpg",
+    alt: "Bathroom masked and prepped for painting in Kelowna",
+    title: "Bathroom: Prep",
+    desc: "Surfaces protected and repairs completed before painting."
+  },
+  {
+    image: "/images/Renovation/bathroom-painting-finished-kelowna.jpg",
+    alt: "Finished bathroom painting in a Kelowna home",
+    title: "Bathroom: Finished",
+    desc: "Clean, even finish on walls and ceiling."
+  },
+  {
+    image: "/images/Renovation/drywall-ceiling-repair-kelowna.jpg",
+    alt: "Ceiling drywall patches during repair in Kelowna",
+    title: "Ceiling Drywall Repair",
+    desc: "Patched and mudded ceiling ready for sanding and paint."
+  },
+  {
+    image: "/images/Renovation/interior-painting-kelowna-hero.jpg",
+    alt: "Repainted room with new vinyl plank flooring in Kelowna",
+    title: "Office Repaint & New Floor",
+    desc: "Walls repainted together with new flooring and baseboards."
+  },
+  {
+    image: "/images/Renovation/bathroom-walls-painted-kelowna.jpg",
+    alt: "Repainted bathroom walls and trim in Kelowna",
+    title: "Bathroom Walls & Trim",
+    desc: "Walls, door frame and trim repainted in a warm neutral."
+  },
+  {
+    image: "/images/Renovation/door-and-trim-painting-kelowna.jpg",
+    alt: "Painted commercial door, frame and walls in Kelowna",
+    title: "Doors & Frames",
+    desc: "Doors and frames painted to match the refreshed walls."
+  }
+];
+
+const faq = [
+  ["Do you repair drywall before painting?", "Yes. Holes, cracks, dents and damaged areas are repaired, taped, mudded and sanded before painting so the finish looks smooth."],
+  ["Can you fix ceiling damage from a leak?", "Yes. Once the source of the leak has been fixed, we can cut out and replace damaged drywall, patch and blend the ceiling, then repaint."],
+  ["Do you paint single rooms or only whole houses?", "Both. We paint single rooms, bathrooms, hallways, full interiors and rental units, and can combine painting with flooring or other repairs."],
+  ["Do you paint doors, trim and baseboards?", "Yes. Doors, frames, baseboards and trim can be included in the painting scope."],
+  ["Do you work on rental and commercial properties?", "Yes. We complete drywall repairs and repaints for landlords, property managers, offices and small commercial spaces in Kelowna and the Okanagan."],
+  ["How do I get an estimate?", "Send photos of the rooms or damaged areas through our contact form, or book a free on-site estimate in Kelowna."]
+];
+
+const related = [
+  { title: "Flooring Installation", href: "/flooring-installation-kelowna/", desc: "Hardwood, vinyl plank, laminate and tile floors." },
+  { title: "Interior Renovations", href: "/interior-renovations-kelowna/", desc: "Complete home interior renovation projects." },
+  { title: "Small Projects & Repairs", href: "/small-projects/", desc: "Doors, trim, repairs and smaller jobs." }
+];
+---
+
+<RenovationLanding
+  title="Drywall Repair & Interior Painting Kelowna | CedarWolf Build + Design"
+  description="Drywall repair, patching, ceiling repairs and interior painting in Kelowna, West Kelowna and Lake Country. Rooms, bathrooms, doors and trim, rental and commercial repaints. Insured, WorkSafeBC covered. Free on-site estimates."
+  h1="Painting & Drywall Repair in Kelowna"
+  eyebrow="Kelowna & Okanagan • Painting & Drywall"
+  intro="Drywall repairs, ceiling patches and interior painting for homes, condos, rentals and offices, prepared properly so the finish looks smooth."
+  serviceName="Painting & Drywall Kelowna"
+  serviceType="Drywall repair and interior painting"
+  serviceOutput="Repaired drywall and painted interior surfaces"
+  url="/painting-drywall-kelowna/"
+  hero="/images/Renovation/interior-painting-kelowna-hero.jpg"
+  heroAlt="Repainted interior walls with new flooring in Kelowna by CedarWolf Build + Design"
+  {services}
+  {projects}
+  {faq}
+  {related}
+/>
